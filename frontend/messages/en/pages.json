@@ -220,6 +220,12 @@
     "feed": "Subscribe to the feed",
     "json": "As JSON",
     "items": {
+      "e2": {
+        "date": "2026-11-11",
+        "version": "1.0.1",
+        "title": "Security update",
+        "text": "The frontend now runs on the latest Node.js 26 with the security fixes of 11 November 2026. No other changes: pull the images and restart."
+      },
       "e1": {
         "date": "2026-11-04",
         "version": "1.0.0",

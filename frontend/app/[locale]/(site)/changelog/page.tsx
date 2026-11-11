@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: L
   return pageMeta(locale, "/changelog", t("metaTitle"), t("metaDescription"));
 }
 
-const ITEMS = ["e1"] as const;
+const ITEMS = ["e2", "e1"] as const;
 
 export default async function ChangelogPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
